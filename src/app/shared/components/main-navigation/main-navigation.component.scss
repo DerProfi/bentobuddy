@@ -1,0 +1,16 @@
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #00b97a;
+  color: white;
+
+  .logo {
+    font-weight: 700;
+    font-size: 1.25rem;
+  }
+  button {
+    border-radius: 0.6rem;
+  }
+}

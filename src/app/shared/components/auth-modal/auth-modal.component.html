@@ -1,0 +1,8 @@
+@if(isBrowser){
+  <div class="modal-background" (click)="close()">
+    <div class="modal-content" (click)="$event.stopPropagation()">
+      <button class="close-btn" (click)="close()">X</button>
+      <div #firebaseUiContainer></div>
+    </div>
+  </div>
+}

@@ -1,0 +1,25 @@
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  padding: 1rem;
+  margin: 0.5rem 0;
+
+  .card-header {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.5rem;
+    h3 {
+      margin: 0;
+      font-weight: 600;
+    }
+    small {
+      color: #666;
+    }
+  }
+
+  .card-content {
+    margin-top: 0.5rem;
+    color: #333;
+    font-size: 0.9rem;
+  }
+}

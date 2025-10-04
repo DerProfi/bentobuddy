@@ -1,0 +1,62 @@
+<!-- HERO-BEREICH (Bild mit Overlay und Action-Buttons) -->
+<section class="hero-section">
+  <div class="hero-bg">
+    <img src="./assets/img/meal-prep.jpg" alt="mealprep" class="hero-image" />
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Meal Prep leicht gemacht</h1>
+      <p>Organisiere deine Mahlzeiten, teile Rezepte mit der Community und erstelle automatisch Einkaufslisten. Gesunde Ernährung war noch nie so einfach!</p>
+      <a routerLink="/recipes" class="primary-btn block">Rezepte entdecken</a>
+      <a routerLink="/planner" class="secondary-btn block">Meal Planer starten</a>
+    </div>
+  </div>
+</section>
+
+<!-- HAUPTSEKTIONEN im Container (zentriert/mobile) -->
+<div>
+  <!-- Info-Section -->
+  <section class="section centered">
+    <h2>Alles für deine Meal Prep Organisation</h2>
+    <p>
+      Von der Rezeptsuche bis zur Einkaufsliste –<br />
+      wir haben alle Tools, die du brauchst
+    </p>
+  </section>
+
+  <!-- Feature Cards -->
+  <section class="feature-cards">
+    <div class="feature-card">
+      <div class="icon-bg green"><span>🍽️</span></div>
+      <p>Entdecke tausende gesunde Rezepte oder teile deine eigenen Kreationen mit der Community</p>
+      <a routerLink="/recipes" class="outlined-btn block">Rezepte ansehen</a>
+    </div>
+    <div class="feature-card">
+      <div class="icon-bg blue"><span>📅</span></div>
+      <p>Plane deine Woche im Voraus und behalte den Überblick über deine Mahlzeiten</p>
+      <a routerLink="/planner" class="outlined-btn block">Planer öffnen</a>
+    </div>
+    <div class="feature-card">
+      <div class="icon-bg violet"><span>🛒</span></div>
+      <p>Automatische Einkaufslisten basierend auf deinen geplanten Mahlzeiten</p>
+      <a routerLink="/shopping-list" class="outlined-btn block">Listen erstellen</a>
+    </div>
+  </section>
+
+  <!-- Beliebte Rezepte -->
+  <section class="popular-section">
+    <div class="between-row">
+      <h3>Beliebte Rezepte</h3>
+      <a routerLink="/recipes" class="outlined-btn small">Alle Rezepte ansehen &rarr;</a>
+    </div>
+    <div class="recipe-card">
+      <img src="assets/recipe1.jpg" alt="Rezeptbild" />
+      <div class="recipe-label-row">
+        <span class="label">Hauptgericht</span>
+        <span class="rating">★ 4.8</span>
+      </div>
+      <h4>Proteinreiche Bowl mit gegrilltem Hähnchen</h4>
+      <p>Knackiges Gemüse, saftiges Fleisch – perfekt für Meal Prep!</p>
+    </div>
+    <!-- Weitere Rezeptkarten hier ... -->
+  </section>
+</div>

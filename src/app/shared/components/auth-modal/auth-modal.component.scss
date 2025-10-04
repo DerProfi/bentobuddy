@@ -1,0 +1,28 @@
+.modal-background {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 1rem 1.2rem 1.5rem 1.2rem;
+  border-radius: 1rem;
+  width: 95vw;
+  max-width: 400px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 0.7rem;
+  right: 1rem;
+  font-size: 1.3rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}

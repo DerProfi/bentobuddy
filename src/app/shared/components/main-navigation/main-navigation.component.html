@@ -1,0 +1,8 @@
+<nav class="main-nav">
+  <div class="logo">BentoBuddy</div>
+  <button class="btn btn-outline-primary" (click)="openAuthModal()">Anmelden / Registrieren</button>
+  @if(showAuthModal()){
+  <app-auth-modal (closeModal)="closeAuthModal()"></app-auth-modal>
+  }
+</nav>
+

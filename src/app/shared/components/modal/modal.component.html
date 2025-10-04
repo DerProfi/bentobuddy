@@ -1,0 +1,6 @@
+<div class="modal-background" (click)="onClose()">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+    <app-button class="close-button" (click)="onClose()">×</app-button>
+    <ng-content></ng-content>
+  </div>
+</div>

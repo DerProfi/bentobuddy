@@ -1,0 +1,12 @@
+<app-button class="cta-button" (click)="openModal()">Details anzeigen</app-button>
+<button (click)="testClick()">Test Klick</button>
+<span>{{test}}</span>
+
+@if (showModal()) {
+  <app-modal (close)="closeModal()">
+    <h2>Modal Title</h2>
+    <p>Inhalt des Modals mit wichtigen Infos oder Formularen</p>
+    <app-button (click)="closeModal()">Schließen</app-button>
+  </app-modal>
+}
+<p>ShowModal Value: {{showModal()}}</p>

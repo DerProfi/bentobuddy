@@ -1,0 +1,191 @@
+// Container für mobiles, zentriertes Layout
+
+.hero-section {
+  position: relative;
+  .hero-bg {
+    position: relative;
+    height: 220px;
+    display: flex;
+    align-items: end;
+    .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 0 0 1.2rem 1.2rem;
+    }
+    .hero-overlay {
+      position: absolute;
+      left: 0; right: 0; bottom: 0; top: 0;
+      background: rgba(40,50,60,0.38);
+      border-radius: 0 0 1.2rem 1.2rem;
+      z-index: 1;
+    }
+    .hero-content {
+      position: absolute;
+      left: 0; right: 0; bottom: 2.4rem; z-index: 2;
+      text-align: center;
+      color: #fff;
+      h1 {
+        font-size: 2rem;
+        margin-bottom: 0.8rem;
+        font-weight: 700;
+        text-shadow: 0 2px 6px rgba(0,0,0,0.17);
+      }
+      p {
+        font-size: 1.06rem;
+        margin-bottom: 1.1rem;
+      }
+      .primary-btn {
+        background: #00b97a;
+        color: #fff;
+        font-size: 1.18rem;
+        font-weight: 700;
+        border: none;
+        border-radius: 0.7rem;
+        padding: 0.7rem 0;
+        margin: 0.15rem 0 0.5rem 0;
+        width: 92%;
+        display: block;
+        text-decoration: none;
+        box-shadow: 0 2px 10px rgba(0,185,122,0.10);
+      }
+      .secondary-btn {
+        border: 2px solid #e0e0e0;
+        background: #fff;
+        color: #333;
+        font-weight: 600;
+        border-radius: 0.6rem;
+        padding: 0.65rem 0;
+        width: 92%;
+        display: block;
+        text-decoration: none;
+      }
+      .block { width: 90%; margin: 0.18rem auto; }
+    }
+  }
+}
+
+.section.centered {
+  padding: 1.7rem 0 0.5rem 0;
+  h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #23272f;
+    text-align: center;
+    margin: 0;
+  }
+  p {
+    color: #586076;
+    text-align: center;
+    margin-top: 0.65rem;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+  }
+}
+
+.feature-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  align-items: center;
+  margin-bottom: 1.6rem;
+  .feature-card {
+    background: #fff;
+    border-radius: 1.22rem;
+    box-shadow: 0 2px 14px rgba(0,0,0,0.08);
+    padding: 1.2rem 0.8rem 1rem 0.8rem;
+    width: 94vw; max-width: 350px;
+    text-align: center;
+    .icon-bg {
+      margin: 0 auto 1rem auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 1.1rem;
+      width: 50px; height: 50px;
+      font-size: 2rem;
+      background: #e8f7ee;
+      &.green { background: #e8f7ee; color: #12b886; }
+      &.blue { background: #eaf3fa; color: #228be6; }
+      &.violet { background: #f3eafc; color: #985eff; }
+    }
+    .outlined-btn {
+      color: #00b97a;
+      border: 2px solid #00b97a;
+      background: transparent;
+      border-radius: 0.6rem;
+      padding: 0.6rem 0;
+      margin-top: 1rem;
+      width: 94%;
+      font-weight: 600;
+      text-decoration: none;
+      display: block;
+    }
+  }
+}
+
+.popular-section {
+  padding-top: 1.3rem;
+  .between-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0.8rem;
+    h3 {
+      margin: 0;
+      font-size: 1.17rem;
+      font-weight: 700;
+      color: #23272f;
+    }
+    .small {
+      font-size: 0.97rem;
+      border-color: #00b97a;
+      color: #00b97a;
+      padding: 0.28rem 1.1rem;
+    }
+  }
+  .recipe-card {
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 2px 14px rgba(0,0,0,0.09);
+    padding: 1rem 1rem 0.7rem 1rem;
+    width: 96vw;
+    max-width: 360px;
+    margin: 1.1rem auto;
+    img {
+      width: 100%;
+      border-radius: 0.8rem;
+      margin-bottom: 0.78rem;
+      object-fit: cover;
+    }
+    .recipe-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .label {
+      color: #0ab676;
+      background: #e7faf2;
+      font-size: 0.95rem;
+      border-radius: 0.5rem;
+      padding: 0.14rem 0.9rem;
+      margin-right: 0.6rem;
+    }
+    .rating {
+      color: #eca71a;
+      font-size: 1.03rem;
+      font-weight: 700;
+    }
+    h4 {
+      margin: 0.71rem 0 0.39rem 0;
+      font-size: 1.09rem;
+      font-weight: 700;
+      color: #23272f;
+    }
+    p {
+      color: #57616b;
+      font-size: 0.98rem;
+      margin-bottom: 0.2rem;
+    }
+  }
+}

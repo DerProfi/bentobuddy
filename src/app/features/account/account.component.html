@@ -1,0 +1,59 @@
+<div class="container account-area">
+  <h1>Meine Rezepte</h1>
+  <p>Verwalte und bearbeite deine eigenen Rezepte</p>
+
+  <!-- Statistiken -->
+  <div class="stat-grid">
+    <div class="stat-card green">4<br><small>Gesamt</small></div>
+    <div class="stat-card blue">2<br><small>Veröffentlicht</small></div>
+    <div class="stat-card orange">2<br><small>Entwürfe</small></div>
+    <div class="stat-card yellow">4.8<br><small>Ø Bewertung</small></div>
+  </div>
+
+  <!-- Suche & Filter -->
+  <div class="filter-card">
+    <input type="text" placeholder="Meine Rezepte durchsuchen..." class="form-control mb-2"/>
+    <div class="row mb-2 gx-2">
+      <div class="col"><select class="form-select"><option>Kategorie: Alle</option></select></div>
+      <div class="col"><select class="form-select"><option>Sortieren: Erstellungsdatum</option></select></div>
+    </div>
+    <div class="tags-list mb-2">
+      <span class="tag">Protein</span>
+      <span class="tag">Low Carb</span>
+      <!-- ... -->
+    </div>
+  </div>
+
+  <!-- Rezepte-Auflistung und Actions -->
+  <div class="d-flex justify-content-between align-items-center my-3">
+    <span>4 Rezepte gefunden</span>
+    <button class="btn btn-success btn-sm">+ Neues Rezept erstellen</button>
+  </div>
+  <div class="recipe-cards">
+    <!-- Rezept-Karte Beispiel -->
+    <div class="recipe-card">
+      <img src="assets/img/meal-prep-adobestock-261802494.jpg" alt="Gericht"/>
+      <div class="card-body">
+        <div class="d-flex align-items-center mb-1">
+          <span class="badge bg-success">Hauptgericht</span>
+          <span class="ms-auto text-warning">★ 4.8</span>
+        </div>
+        <h4>Proteinreiche Bowl mit gegrilltem Hähnchen</h4>
+        <div class="d-flex small my-1">
+          <span class="me-3">⏱ 25 Min</span>
+          <span class="me-3">🍽 4 Portionen</span>
+          <span>📅 15.1.2024</span>
+        </div>
+        <div class="tags-list mb-2">
+          <span class="tag">Protein</span>
+          <span class="tag">Low Carb</span>
+          <span class="tag">Glutenfrei</span>
+        </div>
+        <button class="btn btn-outline-success btn-block mb-1">Ansehen</button>
+      </div>
+      <!-- Status-Label ("Entwurf" oder "Veröffentlicht") als corner badge -->
+      <span class="status-label draft">Entwurf</span>
+    </div>
+    <!-- Mehr Karten bei Bedarf -->
+  </div>
+</div>
