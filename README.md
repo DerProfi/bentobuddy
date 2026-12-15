@@ -1,6 +1,14 @@
 # Bentobuddy
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.4.
+Bentobuddy is a meal prep app: browse and share recipes, plan your meals for the week and get a shopping list generated from your plan.
+
+## Features
+
+- **Recipes** – discover recipes or share your own with the community
+- **Shopping list** – generated automatically from your planned meals
+- **Account** – sign up and sign in
+
+Built with [Angular](https://angular.dev) 20 (generated with [Angular CLI](https://github.com/angular/angular-cli) version 20.3.4, with SSR).
 
 ## Development server
 
